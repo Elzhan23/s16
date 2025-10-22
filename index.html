@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edupage</title>
+
+    <style>
+        body {
+            background-color: white;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .header {
+            background-color: rgb(34, 34, 255);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            color: white;
+            font-size: 28px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .main {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .left {
+            width: 220px;
+            padding: 20px;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            grid-template-rows: repeat(6, 1fr);
+            background-color: aquamarine;
+            padding: 10px;
+            gap: 7px;
+            height: 1000px;
+        }
+
+        .container>div {
+            display: grid;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .box1 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 1/3;
+            grid-row: 1/2;
+        }
+
+        .box2 {
+            background-color: rgb(226, 120, 27);
+            grid-column: 3/5;
+            grid-row: 1/2;
+        }
+
+        .box3 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 5/6;
+            grid-row: 1/2;
+        }
+
+        .box4 {
+            background-color: rgb(165, 43, 226);
+            grid-column: 6/7;
+            grid-row: 1/2;
+        }
+
+        .box5 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 8/10;
+            grid-row: 1/2;
+        }
+
+        .box6 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 1/5;
+            grid-row: 2/3;
+        }
+
+        .box7 {
+            background-color: rgb(226, 23, 179);
+            grid-column: 5/7;
+            grid-row: 2/3;
+        }
+
+        .box8 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 8/9;
+            grid-row: 2/3;
+        }
+
+        .box9 {
+            background-color: rgb(226, 120, 27);
+            grid-column: 1/3;
+            grid-row: 3/4;
+        }
+
+        .box10 {
+            background-color: rgb(165, 43, 226);
+            grid-column: 3/5;
+            grid-row: 3/4;
+        }
+
+        .box11 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 5/7;
+            grid-row: 3/4;
+        }
+
+        .box12 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 8/10;
+            grid-row: 3/4;
+        }
+
+        .box13 {
+            background-color: rgb(226, 120, 27);
+            grid-column: 1/3;
+            grid-row: 4/5;
+        }
+
+        .box14 {
+            background-color: rgb(165, 43, 226);
+            grid-column: 3/5;
+            grid-row: 4/5;
+        }
+
+        .box15 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 5/6;
+            grid-row: 4/5;
+        }
+
+        .box16 {
+            background-color: rgb(165, 43, 226);
+            grid-column: 6/7;
+            grid-row: 4/5;
+        }
+
+        .box17 {
+            background-color: rgb(86, 86, 86);
+            grid-column: 8/10;
+            grid-row: 4/5;
+        }
+
+        .box18 {
+            background-color: rgb(226, 120, 27);
+            grid-column: 1/2;
+            grid-row: 5/6;
+        }
+
+        .box19 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 2/3;
+            grid-row: 5/6;
+        }
+
+        .box20 {
+            background-color: rgb(165, 43, 226);
+            grid-column: 3/5;
+            grid-row: 5/6;
+        }
+
+        .box21 {
+            background-color: rgb(226, 23, 179);
+            grid-column: 5/7;
+            grid-row: 5/6;
+        }
+
+        .box22 {
+            background-color: rgb(43, 174, 226);
+            grid-column: 8/10;
+            grid-row: 5/6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <p>Start</p>
+        <p>Get help | You are logged as</p>
+    </div>
+
+    <div class="main">
+        <div class="left">
+            <p>Home</p>
+            <p>Notification</p>
+            <p>Web page</p>
+            <p>Class registfres</p>
+            <p>Grades</p>
+            <p>Curriculum</p>
+            <p>Results</p>
+            <p>Education</p>
+            <p>Communication</p>
+        </div>
+
+        <div class="container">
+            <div class="box1">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box2">Факультативтік ағылшын тілі</div>
+            <div class="box3">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box4">КМ2. OH 2.1-2.3</div>
+            <div class="box5">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box6">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box7">ЖММ.1 Дене қасиеттерін дамыту</div>
+            <div class="box8">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box9">Факультативтік ағылшын тілі</div>
+            <div class="box10">КМ2. OH 2.1-2.3 Math</div>
+            <div class="box11">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box12">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box13">Факультативтік ағылшын тілі</div>
+            <div class="box14">КМ2. OH 2.1-2.3 Math</div>
+            <div class="box15">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box16">TC</div>
+            <div class="box17">КМ1. OH 1.4 Түрік тілі</div>
+            <div class="box18">Факультативтік ағылшын тілі</div>
+            <div class="box19">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+            <div class="box20">КМ2. OH 2.1-2.3 Math</div>
+            <div class="box21">ЖММ.1 Дене қасиеттерін дамыту</div>
+            <div class="box22">КМ3 OH 3.1-3.3. Web-бағдарламалау</div>
+        </div>
+    </div>
+</body>
+
+</html>
